@@ -1,0 +1,302 @@
+Car_Name,Year,Selling_Price,Present_Price,Kms_Driven,Fuel_Type,Seller_Type,Transmission,Owner,Total Sale,Profit
+ritz,2014,3.35,5.59,27000,Petrol,Dealer,Manual,2,666,2231.1
+sx4,2013,4.75,9.54,43000,Diesel,Dealer,Manual,6,539,2560.25
+ciaz,2017,7.25,9.85,6900,Petrol,Dealer,Manual,7,513,3719.25
+wagon r,2011,2.85,4.15,5200,Petrol,Dealer,Manual,3,668,1903.8
+swift,2014,4.6,6.87,42450,Diesel,Dealer,Manual,1,770,3542
+vitara brezza,2018,9.25,9.83,2071,Diesel,Dealer,Manual,2,862,7973.5
+ciaz,2015,6.75,8.12,18796,Petrol,Dealer,Manual,2,197,1329.75
+s cross,2015,6.5,8.61,33429,Diesel,Dealer,Manual,4,104,676
+ciaz,2016,8.75,8.89,20273,Diesel,Dealer,Manual,10,34,297.5
+ciaz,2015,7.45,8.92,42367,Diesel,Dealer,Manual,10,267,1989.15
+alto 800,2017,2.85,3.6,2135,Petrol,Dealer,Manual,10,15,42.75
+ciaz,2015,6.85,10.38,51000,Diesel,Dealer,Manual,3,160,1096
+ciaz,2015,7.5,9.94,15000,Petrol,Dealer,Automatic,5,882,6615
+ertiga,2015,6.1,7.71,26000,Petrol,Dealer,Manual,3,486,2964.6
+dzire,2009,2.25,7.21,77427,Petrol,Dealer,Manual,1,426,958.5
+ertiga,2016,7.75,10.79,43000,Diesel,Dealer,Manual,10,546,4231.5
+ertiga,2015,7.25,10.79,41678,Diesel,Dealer,Manual,6,140,1015
+ertiga,2016,7.75,10.79,43000,Diesel,Dealer,Manual,10,885,6858.75
+wagon r,2015,3.25,5.09,35500,CNG,Dealer,Manual,2,999,3246.75
+sx4,2010,2.65,7.98,41442,Petrol,Dealer,Manual,2,551,1460.15
+alto k10,2016,2.85,3.95,25000,Petrol,Dealer,Manual,9,78,222.3
+ignis,2017,4.9,5.71,2400,Petrol,Dealer,Manual,3,973,4767.7
+sx4,2011,4.4,8.01,50000,Petrol,Dealer,Automatic,4,677,2978.8
+alto k10,2014,2.5,3.46,45280,Petrol,Dealer,Manual,1,434,1085
+wagon r,2013,2.9,4.41,56879,Petrol,Dealer,Manual,10,613,1777.7
+swift,2011,3,4.99,20000,Petrol,Dealer,Manual,3,400,1200
+swift,2013,4.15,5.87,55138,Petrol,Dealer,Manual,6,185,767.75
+swift,2017,6,6.49,16200,Petrol,Individual,Manual,5,877,5262
+alto k10,2010,1.95,3.95,44542,Petrol,Dealer,Manual,1,126,245.7
+ciaz,2015,7.45,10.38,45000,Diesel,Dealer,Manual,1,19,141.55
+ritz,2012,3.1,5.98,51439,Diesel,Dealer,Manual,6,350,1085
+ritz,2011,2.35,4.89,54200,Petrol,Dealer,Manual,1,291,683.85
+swift,2014,4.95,7.49,39000,Diesel,Dealer,Manual,6,597,2955.15
+ertiga,2014,6,9.95,45000,Diesel,Dealer,Manual,9,499,2994
+dzire,2014,5.5,8.06,45000,Diesel,Dealer,Manual,2,807,4438.5
+sx4,2011,2.95,7.74,49998,CNG,Dealer,Manual,7,784,2312.8
+dzire,2015,4.65,7.2,48767,Petrol,Dealer,Manual,4,460,2139
+800,2003,0.35,2.28,127000,Petrol,Individual,Manual,10,188,65.8
+alto k10,2016,3,3.76,10079,Petrol,Dealer,Manual,10,54,162
+sx4,2003,2.25,7.98,62000,Petrol,Dealer,Manual,5,695,1563.75
+baleno,2016,5.85,7.87,24524,Petrol,Dealer,Automatic,9,435,2544.75
+alto k10,2014,2.55,3.98,46706,Petrol,Dealer,Manual,6,36,91.8
+sx4,2008,1.95,7.15,58000,Petrol,Dealer,Manual,3,765,1491.75
+dzire,2014,5.5,8.06,45780,Diesel,Dealer,Manual,8,969,5329.5
+omni,2012,1.25,2.69,50000,Petrol,Dealer,Manual,7,951,1188.75
+ciaz,2014,7.5,12.04,15000,Petrol,Dealer,Automatic,6,923,6922.5
+ritz,2013,2.65,4.89,64532,Petrol,Dealer,Manual,9,996,2639.4
+wagon r,2006,1.05,4.15,65000,Petrol,Dealer,Manual,3,137,143.85
+ertiga,2015,5.8,7.71,25870,Petrol,Dealer,Manual,3,789,4576.2
+ciaz,2017,7.75,9.29,37000,Petrol,Dealer,Automatic,7,439,3402.25
+fortuner,2012,14.9,30.61,104707,Diesel,Dealer,Automatic,1,903,13454.7
+fortuner,2015,23,30.61,40000,Diesel,Dealer,Automatic,1,36,828
+innova,2017,18,19.77,15000,Diesel,Dealer,Automatic,5,345,6210
+fortuner,2013,16,30.61,135000,Diesel,Individual,Automatic,3,56,896
+innova,2005,2.75,10.21,90000,Petrol,Individual,Manual,10,324,891
+corolla altis,2009,3.6,15.04,70000,Petrol,Dealer,Automatic,9,800,2880
+etios cross,2015,4.5,7.27,40534,Petrol,Dealer,Manual,9,24,108
+corolla altis,2010,4.75,18.54,50000,Petrol,Dealer,Manual,3,162,769.5
+etios g,2014,4.1,6.8,39485,Petrol,Dealer,Manual,9,896,3673.6
+fortuner,2014,19.99,35.96,41000,Diesel,Dealer,Automatic,1,649,12973.51
+corolla altis,2013,6.95,18.61,40001,Petrol,Dealer,Manual,5,772,5365.4
+etios cross,2015,4.5,7.7,40588,Petrol,Dealer,Manual,9,836,3762
+fortuner,2014,18.75,35.96,78000,Diesel,Dealer,Automatic,2,601,11268.75
+fortuner,2015,23.5,35.96,47000,Diesel,Dealer,Automatic,8,13,305.5
+fortuner,2017,33,36.23,6000,Diesel,Dealer,Automatic,8,944,31152
+etios liva,2014,4.75,6.95,45000,Diesel,Dealer,Manual,10,202,959.5
+innova,2017,19.75,23.15,11000,Petrol,Dealer,Automatic,3,681,13449.75
+fortuner,2010,9.25,20.45,59000,Diesel,Dealer,Manual,8,739,6835.75
+corolla altis,2011,4.35,13.74,88000,Petrol,Dealer,Manual,4,216,939.6
+corolla altis,2016,14.25,20.91,12000,Petrol,Dealer,Manual,2,300,4275
+etios liva,2014,3.95,6.76,71000,Diesel,Dealer,Manual,10,93,367.35
+corolla altis,2011,4.5,12.48,45000,Diesel,Dealer,Manual,4,8,36
+corolla altis,2013,7.45,18.61,56001,Petrol,Dealer,Manual,9,682,5080.9
+etios liva,2011,2.65,5.71,43000,Petrol,Dealer,Manual,7,873,2313.45
+etios cross,2014,4.9,8.93,83000,Diesel,Dealer,Manual,7,858,4204.2
+etios g,2015,3.95,6.8,36000,Petrol,Dealer,Manual,6,57,225.15
+corolla altis,2013,5.5,14.68,72000,Petrol,Dealer,Manual,1,610,3355
+corolla,2004,1.5,12.35,135154,Petrol,Dealer,Automatic,4,484,726
+corolla altis,2010,5.25,22.83,80000,Petrol,Dealer,Automatic,10,827,4341.75
+fortuner,2012,14.5,30.61,89000,Diesel,Dealer,Automatic,9,468,6786
+corolla altis,2016,14.73,14.89,23000,Diesel,Dealer,Manual,6,420,6186.6
+etios gd,2015,4.75,7.85,40000,Diesel,Dealer,Manual,8,268,1273
+innova,2017,23,25.39,15000,Diesel,Dealer,Automatic,10,425,9775
+innova,2015,12.5,13.46,38000,Diesel,Dealer,Manual,3,915,11437.5
+innova,2005,3.49,13.46,197176,Diesel,Dealer,Manual,8,644,2247.56
+camry,2006,2.5,23.73,142000,Petrol,Individual,Automatic,8,544,1360
+land cruiser,2010,35,92.6,78000,Diesel,Dealer,Manual,1,911,31885
+corolla altis,2012,5.9,13.74,56000,Petrol,Dealer,Manual,9,82,483.8
+etios liva,2013,3.45,6.05,47000,Petrol,Dealer,Manual,2,315,1086.75
+etios g,2014,4.75,6.76,40000,Petrol,Dealer,Manual,4,827,3928.25
+corolla altis,2009,3.8,18.61,62000,Petrol,Dealer,Manual,1,510,1938
+innova,2014,11.25,16.09,58242,Diesel,Dealer,Manual,5,811,9123.75
+innova,2005,3.51,13.7,75000,Petrol,Dealer,Manual,2,555,1948.05
+fortuner,2015,23,30.61,40000,Diesel,Dealer,Automatic,2,375,8625
+corolla altis,2008,4,22.78,89000,Petrol,Dealer,Automatic,3,907,3628
+corolla altis,2012,5.85,18.61,72000,Petrol,Dealer,Manual,7,293,1714.05
+innova,2016,20.75,25.39,29000,Diesel,Dealer,Automatic,5,915,18986.25
+corolla altis,2017,17,18.64,8700,Petrol,Dealer,Manual,2,73,1241
+corolla altis,2013,7.05,18.61,45000,Petrol,Dealer,Manual,7,375,2643.75
+fortuner,2010,9.65,20.45,50024,Diesel,Dealer,Manual,3,436,4207.4
+Royal Enfield Thunder 500,2016,1.75,1.9,3000,Petrol,Individual,Manual,6,681,1191.75
+UM Renegade Mojave,2017,1.7,1.82,1400,Petrol,Individual,Manual,1,459,780.3
+KTM RC200,2017,1.65,1.78,4000,Petrol,Individual,Manual,6,221,364.65
+Bajaj Dominar 400,2017,1.45,1.6,1200,Petrol,Individual,Manual,1,468,678.6
+Royal Enfield Classic 350,2017,1.35,1.47,4100,Petrol,Individual,Manual,4,475,641.25
+KTM RC390,2015,1.35,2.37,21700,Petrol,Individual,Manual,5,164,221.4
+Hyosung GT250R,2014,1.35,3.45,16500,Petrol,Individual,Manual,3,332,448.2
+Royal Enfield Thunder 350,2013,1.25,1.5,15000,Petrol,Individual,Manual,10,883,1103.75
+Royal Enfield Thunder 350,2016,1.2,1.5,18000,Petrol,Individual,Manual,5,193,231.6
+Royal Enfield Classic 350,2017,1.2,1.47,11000,Petrol,Individual,Manual,9,993,1191.6
+KTM RC200,2016,1.2,1.78,6000,Petrol,Individual,Manual,4,519,622.8
+Royal Enfield Thunder 350,2016,1.15,1.5,8700,Petrol,Individual,Manual,8,62,71.3
+KTM 390 Duke ,2014,1.15,2.4,7000,Petrol,Individual,Manual,4,3,3.45
+Mahindra Mojo XT300,2016,1.15,1.4,35000,Petrol,Individual,Manual,3,287,330.05
+Royal Enfield Classic 350,2015,1.15,1.47,17000,Petrol,Individual,Manual,4,805,925.75
+Royal Enfield Classic 350,2015,1.11,1.47,17500,Petrol,Individual,Manual,6,970,1076.7
+Royal Enfield Classic 350,2013,1.1,1.47,33000,Petrol,Individual,Manual,10,715,786.5
+Royal Enfield Thunder 500,2015,1.1,1.9,14000,Petrol,Individual,Manual,1,763,839.3
+Royal Enfield Classic 350,2015,1.1,1.47,26000,Petrol,Individual,Manual,8,134,147.4
+Royal Enfield Thunder 500,2013,1.05,1.9,5400,Petrol,Individual,Manual,1,468,491.4
+Bajaj Pulsar RS200,2016,1.05,1.26,5700,Petrol,Individual,Manual,1,41,43.05
+Royal Enfield Thunder 350,2011,1.05,1.5,6900,Petrol,Individual,Manual,3,775,813.75
+Royal Enfield Bullet 350,2016,1.05,1.17,6000,Petrol,Individual,Manual,4,271,284.55
+Royal Enfield Classic 350,2013,1,1.47,46500,Petrol,Individual,Manual,4,860,860
+Royal Enfield Classic 500,2012,0.95,1.75,11500,Petrol,Individual,Manual,7,833,791.35
+Royal Enfield Classic 500,2009,0.9,1.75,40000,Petrol,Individual,Manual,6,773,695.7
+Bajaj Avenger 220,2017,0.9,0.95,1300,Petrol,Individual,Manual,1,164,147.6
+Bajaj Avenger 150,2016,0.75,0.8,7000,Petrol,Individual,Manual,1,287,215.25
+Honda CB Hornet 160R,2017,0.8,0.87,3000,Petrol,Individual,Manual,9,486,388.8
+Yamaha FZ S V 2.0,2017,0.78,0.84,5000,Petrol,Individual,Manual,9,442,344.76
+Honda CB Hornet 160R,2017,0.75,0.87,11000,Petrol,Individual,Manual,4,939,704.25
+Yamaha FZ 16,2015,0.75,0.82,18000,Petrol,Individual,Manual,4,184,138
+Bajaj Avenger 220,2017,0.75,0.95,3500,Petrol,Individual,Manual,2,359,269.25
+Bajaj Avenger 220,2016,0.72,0.95,500,Petrol,Individual,Manual,7,970,698.4
+TVS Apache RTR 160,2017,0.65,0.81,11800,Petrol,Individual,Manual,5,487,316.55
+Bajaj Pulsar 150,2015,0.65,0.74,5000,Petrol,Individual,Manual,3,114,74.1
+Honda CBR 150,2014,0.65,1.2,23500,Petrol,Individual,Manual,2,613,398.45
+Hero Extreme,2013,0.65,0.787,16000,Petrol,Individual,Manual,9,792,514.8
+Honda CB Hornet 160R,2016,0.6,0.87,15000,Petrol,Individual,Manual,3,244,146.4
+Bajaj Avenger 220 dtsi,2015,0.6,0.95,16600,Petrol,Individual,Manual,6,531,318.6
+Honda CBR 150,2013,0.6,1.2,32000,Petrol,Individual,Manual,2,351,210.6
+Bajaj Avenger 150 street,2016,0.6,0.8,20000,Petrol,Individual,Manual,6,55,33
+Yamaha FZ  v 2.0,2015,0.6,0.84,29000,Petrol,Individual,Manual,10,550,330
+Yamaha FZ  v 2.0,2016,0.6,0.84,25000,Petrol,Individual,Manual,9,727,436.2
+Bajaj Pulsar  NS 200,2014,0.6,0.99,25000,Petrol,Individual,Manual,1,513,307.8
+TVS Apache RTR 160,2012,0.6,0.81,19000,Petrol,Individual,Manual,7,917,550.2
+Hero Extreme,2014,0.55,0.787,15000,Petrol,Individual,Manual,1,470,258.5
+Yamaha FZ S V 2.0,2015,0.55,0.84,58000,Petrol,Individual,Manual,4,987,542.85
+Bajaj Pulsar 220 F,2010,0.52,0.94,45000,Petrol,Individual,Manual,10,660,343.2
+Bajaj Pulsar 220 F,2016,0.51,0.94,24000,Petrol,Individual,Manual,7,140,71.4
+TVS Apache RTR 180,2011,0.5,0.826,6000,Petrol,Individual,Manual,4,962,481
+Hero Passion X pro,2016,0.5,0.55,31000,Petrol,Individual,Manual,6,614,307
+Bajaj Pulsar NS 200,2012,0.5,0.99,13000,Petrol,Individual,Manual,7,36,18
+Bajaj Pulsar NS 200,2013,0.5,0.99,45000,Petrol,Individual,Manual,5,281,140.5
+Yamaha Fazer ,2014,0.5,0.88,8000,Petrol,Individual,Manual,5,421,210.5
+Honda Activa 4G,2017,0.48,0.51,4300,Petrol,Individual,Automatic,5,109,52.32
+TVS Sport ,2017,0.48,0.52,15000,Petrol,Individual,Manual,1,433,207.84
+Yamaha FZ S V 2.0,2015,0.48,0.84,23000,Petrol,Individual,Manual,8,222,106.56
+Honda Dream Yuga ,2017,0.48,0.54,8600,Petrol,Individual,Manual,6,815,391.2
+Honda Activa 4G,2017,0.45,0.51,4000,Petrol,Individual,Automatic,6,683,307.35
+Bajaj Avenger Street 220,2011,0.45,0.95,24000,Petrol,Individual,Manual,4,281,126.45
+TVS Apache RTR 180,2014,0.45,0.826,23000,Petrol,Individual,Manual,9,189,85.05
+Bajaj Pulsar NS 200,2012,0.45,0.99,14500,Petrol,Individual,Manual,7,202,90.9
+Bajaj Avenger 220 dtsi,2010,0.45,0.95,27000,Petrol,Individual,Manual,10,157,70.65
+Hero Splender iSmart,2016,0.45,0.54,14000,Petrol,Individual,Manual,10,599,269.55
+Activa 3g,2016,0.45,0.54,500,Petrol,Individual,Automatic,9,231,103.95
+Hero Passion Pro,2016,0.45,0.55,1000,Petrol,Individual,Manual,10,941,423.45
+TVS Apache RTR 160,2014,0.42,0.81,42000,Petrol,Individual,Manual,9,292,122.64
+Honda CB Trigger,2013,0.42,0.73,12000,Petrol,Individual,Manual,2,280,117.6
+Hero Splender iSmart,2015,0.4,0.54,14000,Petrol,Individual,Manual,1,590,236
+Yamaha FZ S ,2012,0.4,0.83,5500,Petrol,Individual,Manual,9,252,100.8
+Hero Passion Pro,2015,0.4,0.55,6700,Petrol,Individual,Manual,1,713,285.2
+Bajaj Pulsar 135 LS,2014,0.4,0.64,13700,Petrol,Individual,Manual,7,851,340.4
+Activa 4g,2017,0.4,0.51,1300,Petrol,Individual,Automatic,2,322,128.8
+Honda CB Unicorn,2015,0.38,0.72,38600,Petrol,Individual,Manual,5,937,356.06
+Hero Honda CBZ extreme,2011,0.38,0.787,75000,Petrol,Individual,Manual,5,631,239.78
+Honda Karizma,2011,0.35,1.05,30000,Petrol,Individual,Manual,2,308,107.8
+Honda Activa 125,2016,0.35,0.57,24000,Petrol,Individual,Automatic,5,837,292.95
+TVS Jupyter,2014,0.35,0.52,19000,Petrol,Individual,Automatic,10,837,292.95
+Honda Karizma,2010,0.31,1.05,213000,Petrol,Individual,Manual,6,684,212.04
+Hero Honda Passion Pro,2012,0.3,0.51,60000,Petrol,Individual,Manual,2,868,260.4
+Hero Splender Plus,2016,0.3,0.48,50000,Petrol,Individual,Manual,5,944,283.2
+Honda CB Shine,2013,0.3,0.58,30000,Petrol,Individual,Manual,8,596,178.8
+Bajaj Discover 100,2013,0.27,0.47,21000,Petrol,Individual,Manual,10,121,32.67
+Bajaj Pulsar 150,2008,0.25,0.75,26000,Petrol,Individual,Manual,9,330,82.5
+Suzuki Access 125,2008,0.25,0.58,1900,Petrol,Individual,Automatic,5,718,179.5
+TVS Wego,2010,0.25,0.52,22000,Petrol,Individual,Automatic,7,476,119
+Honda CB twister,2013,0.25,0.51,32000,Petrol,Individual,Manual,4,326,81.5
+Hero Glamour,2013,0.25,0.57,18000,Petrol,Individual,Manual,6,570,142.5
+Hero Super Splendor,2005,0.2,0.57,55000,Petrol,Individual,Manual,2,143,28.6
+Bajaj Pulsar 150,2008,0.2,0.75,60000,Petrol,Individual,Manual,7,695,139
+Bajaj Discover 125,2012,0.2,0.57,25000,Petrol,Individual,Manual,8,428,85.6
+Hero Hunk,2007,0.2,0.75,49000,Petrol,Individual,Manual,7,332,66.4
+Hero  Ignitor Disc,2013,0.2,0.65,24000,Petrol,Individual,Manual,9,746,149.2
+Hero  CBZ Xtreme,2008,0.2,0.787,50000,Petrol,Individual,Manual,7,511,102.2
+Bajaj  ct 100,2015,0.18,0.32,35000,Petrol,Individual,Manual,3,254,45.72
+Activa 3g,2008,0.17,0.52,500000,Petrol,Individual,Automatic,7,605,102.85
+Honda CB twister,2010,0.16,0.51,33000,Petrol,Individual,Manual,5,731,116.96
+Bajaj Discover 125,2011,0.15,0.57,35000,Petrol,Individual,Manual,6,350,52.5
+Honda CB Shine,2007,0.12,0.58,53000,Petrol,Individual,Manual,5,57,6.84
+Bajaj Pulsar 150,2006,0.1,0.75,92233,Petrol,Individual,Manual,2,45,4.5
+i20,2010,3.25,6.79,58000,Diesel,Dealer,Manual,1,211,685.75
+grand i10,2015,4.4,5.7,28200,Petrol,Dealer,Manual,8,728,3203.2
+i10,2011,2.95,4.6,53460,Petrol,Dealer,Manual,10,705,2079.75
+eon,2015,2.75,4.43,28282,Petrol,Dealer,Manual,6,56,154
+grand i10,2016,5.25,5.7,3493,Petrol,Dealer,Manual,2,909,4772.25
+xcent,2017,5.75,7.13,12479,Petrol,Dealer,Manual,9,359,2064.25
+grand i10,2015,5.15,5.7,34797,Petrol,Dealer,Automatic,3,767,3950.05
+i20,2017,7.9,8.1,3435,Petrol,Dealer,Manual,10,462,3649.8
+grand i10,2015,4.85,5.7,21125,Diesel,Dealer,Manual,9,708,3433.8
+i10,2012,3.1,4.6,35775,Petrol,Dealer,Manual,6,122,378.2
+elantra,2015,11.75,14.79,43535,Diesel,Dealer,Manual,1,617,7249.75
+creta,2016,11.25,13.6,22671,Petrol,Dealer,Manual,10,201,2261.25
+i20,2011,2.9,6.79,31604,Petrol,Dealer,Manual,7,127,368.3
+grand i10,2017,5.25,5.7,20114,Petrol,Dealer,Manual,1,438,2299.5
+verna,2012,4.5,9.4,36100,Petrol,Dealer,Manual,8,791,3559.5
+eon,2016,2.9,4.43,12500,Petrol,Dealer,Manual,10,700,2030
+eon,2016,3.15,4.43,15000,Petrol,Dealer,Manual,4,513,1615.95
+verna,2014,6.45,9.4,45078,Petrol,Dealer,Manual,4,405,2612.25
+verna,2012,4.5,9.4,36000,Petrol,Dealer,Manual,9,514,2313
+eon,2017,3.5,4.43,38488,Petrol,Dealer,Manual,3,773,2705.5
+i20,2013,4.5,6.79,32000,Petrol,Dealer,Automatic,9,838,3771
+i20,2014,6,7.6,77632,Diesel,Dealer,Manual,5,908,5448
+verna,2015,8.25,9.4,61381,Diesel,Dealer,Manual,5,236,1947
+verna,2013,5.11,9.4,36198,Petrol,Dealer,Automatic,10,993,5074.23
+i10,2011,2.7,4.6,22517,Petrol,Dealer,Manual,4,834,2251.8
+grand i10,2015,5.25,5.7,24678,Petrol,Dealer,Manual,10,410,2152.5
+i10,2011,2.55,4.43,57000,Petrol,Dealer,Manual,2,679,1731.45
+verna,2012,4.95,9.4,60000,Diesel,Dealer,Manual,3,866,4286.7
+i20,2012,3.1,6.79,52132,Diesel,Dealer,Manual,3,707,2191.7
+verna,2013,6.15,9.4,45000,Diesel,Dealer,Manual,3,918,5645.7
+verna,2017,9.25,9.4,15001,Petrol,Dealer,Manual,5,726,6715.5
+elantra,2015,11.45,14.79,12900,Petrol,Dealer,Automatic,9,896,10259.2
+grand i10,2013,3.9,5.7,53000,Diesel,Dealer,Manual,5,882,3439.8
+grand i10,2015,5.5,5.7,4492,Petrol,Dealer,Manual,2,828,4554
+verna,2017,9.1,9.4,15141,Petrol,Dealer,Manual,5,827,7525.7
+eon,2016,3.1,4.43,11849,Petrol,Dealer,Manual,1,910,2821
+creta,2015,11.25,13.6,68000,Diesel,Dealer,Manual,9,236,2655
+verna,2013,4.8,9.4,60241,Petrol,Dealer,Manual,9,479,2299.2
+eon,2012,2,4.43,23709,Petrol,Dealer,Manual,6,123,246
+verna,2012,5.35,9.4,32322,Diesel,Dealer,Manual,5,764,4087.4
+xcent,2015,4.75,7.13,35866,Petrol,Dealer,Manual,9,735,3491.25
+xcent,2014,4.4,7.13,34000,Petrol,Dealer,Manual,5,323,1421.2
+i20,2016,6.25,7.6,7000,Petrol,Dealer,Manual,9,814,5087.5
+verna,2013,5.95,9.4,49000,Diesel,Dealer,Manual,3,505,3004.75
+verna,2012,5.2,9.4,71000,Diesel,Dealer,Manual,7,497,2584.4
+i20,2012,3.75,6.79,35000,Petrol,Dealer,Manual,5,518,1942.5
+verna,2015,5.95,9.4,36000,Petrol,Dealer,Manual,6,747,4444.65
+i10,2013,4,4.6,30000,Petrol,Dealer,Manual,4,839,3356
+i20,2016,5.25,7.6,17000,Petrol,Dealer,Manual,8,972,5103
+creta,2016,12.9,13.6,35934,Diesel,Dealer,Manual,3,262,3379.8
+city,2013,5,9.9,56701,Petrol,Dealer,Manual,9,445,2225
+brio,2015,5.4,6.82,31427,Petrol,Dealer,Automatic,3,218,1177.2
+city,2014,7.2,9.9,48000,Diesel,Dealer,Manual,10,109,784.8
+city,2013,5.25,9.9,54242,Petrol,Dealer,Manual,6,290,1522.5
+brio,2012,3,5.35,53675,Petrol,Dealer,Manual,2,314,942
+city,2016,10.25,13.6,49562,Petrol,Dealer,Manual,5,465,4766.25
+city,2015,8.5,13.6,40324,Petrol,Dealer,Manual,7,117,994.5
+city,2015,8.4,13.6,25000,Petrol,Dealer,Manual,3,948,7963.2
+amaze,2014,3.9,7,36054,Petrol,Dealer,Manual,5,963,3755.7
+city,2016,9.15,13.6,29223,Petrol,Dealer,Manual,5,307,2809.05
+brio,2016,5.5,5.97,5600,Petrol,Dealer,Manual,10,456,2508
+amaze,2015,4,5.8,40023,Petrol,Dealer,Manual,8,69,276
+jazz,2016,6.6,7.7,16002,Petrol,Dealer,Manual,1,72,475.2
+amaze,2015,4,7,40026,Petrol,Dealer,Manual,9,56,224
+jazz,2017,6.5,8.7,21200,Petrol,Dealer,Manual,4,484,3146
+amaze,2014,3.65,7,35000,Petrol,Dealer,Manual,3,802,2927.3
+city,2016,8.35,9.4,19434,Diesel,Dealer,Manual,4,886,7398.1
+brio,2017,4.8,5.8,19000,Petrol,Dealer,Manual,10,324,1555.2
+city,2015,6.7,10,18828,Petrol,Dealer,Manual,9,376,2519.2
+city,2011,4.1,10,69341,Petrol,Dealer,Manual,2,13,53.3
+city,2009,3,10,69562,Petrol,Dealer,Manual,3,871,2613
+city,2015,7.5,10,27600,Petrol,Dealer,Manual,5,457,3427.5
+jazz,2010,2.25,7.5,61203,Petrol,Dealer,Manual,3,928,2088
+brio,2014,5.3,6.8,16500,Petrol,Dealer,Manual,10,566,2999.8
+city,2016,10.9,13.6,30753,Petrol,Dealer,Automatic,6,520,5668
+city,2015,8.65,13.6,24800,Petrol,Dealer,Manual,9,489,4229.85
+city,2015,9.7,13.6,21780,Petrol,Dealer,Manual,7,304,2948.8
+jazz,2016,6,8.4,4000,Petrol,Dealer,Manual,6,409,2454
+city,2014,6.25,13.6,40126,Petrol,Dealer,Manual,2,307,1918.75
+brio,2015,5.25,5.9,14465,Petrol,Dealer,Manual,9,841,4415.25
+city,2006,2.1,7.6,50456,Petrol,Dealer,Manual,6,574,1205.4
+city,2014,8.25,14,63000,Diesel,Dealer,Manual,1,930,7672.5
+city,2016,8.99,11.8,9010,Petrol,Dealer,Manual,9,642,5771.58
+brio,2013,3.5,5.9,9800,Petrol,Dealer,Manual,3,674,2359
+jazz,2016,7.4,8.5,15059,Petrol,Dealer,Automatic,4,909,6726.6
+jazz,2016,5.65,7.9,28569,Petrol,Dealer,Manual,1,214,1209.1
+amaze,2015,5.75,7.5,44000,Petrol,Dealer,Automatic,9,843,4847.25
+city,2015,8.4,13.6,34000,Petrol,Dealer,Manual,2,131,1100.4
+city,2016,10.11,13.6,10980,Petrol,Dealer,Manual,7,192,1941.12
+amaze,2014,4.5,6.4,19000,Petrol,Dealer,Manual,10,731,3289.5
+brio,2015,5.4,6.1,31427,Petrol,Dealer,Manual,9,737,3979.8
+jazz,2016,6.4,8.4,12000,Petrol,Dealer,Manual,6,643,4115.2
+city,2010,3.25,9.9,38000,Petrol,Dealer,Manual,5,133,432.25
+amaze,2014,3.75,6.8,33019,Petrol,Dealer,Manual,6,600,2250
+city,2015,8.55,13.09,60076,Diesel,Dealer,Manual,6,945,8079.75
+city,2016,9.5,11.6,33988,Diesel,Dealer,Manual,2,486,4617
+brio,2015,4,5.9,60000,Petrol,Dealer,Manual,10,84,336
+city,2009,3.35,11,87934,Petrol,Dealer,Manual,1,222,743.7
+city,2017,11.5,12.5,9000,Diesel,Dealer,Manual,2,897,10315.5
+brio,2016,5.3,5.9,5464,Petrol,Dealer,Manual,2,696,3688.8
